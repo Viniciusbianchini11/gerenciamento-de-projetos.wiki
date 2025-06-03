@@ -2,10 +2,11 @@
 
 
 
+![atividades](https://github.com/user-attachments/assets/f5ceb6e8-dfe5-4214-9c4d-a8519e6f2695)
+![negócios](https://github.com/user-attachments/assets/045ccfec-0f83-4a02-aa26-0ea797ad8d82)
 
 
-![image](https://github.com/user-attachments/assets/2a097347-55cb-499c-aa73-aed7db8bdeda)
-![image](https://github.com/user-attachments/assets/e0b75c63-40e8-4711-a318-eaa530c7739b)
+
 
 ## 1. Diagrama de Atividades
 
